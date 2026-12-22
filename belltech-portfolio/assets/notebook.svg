@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500">
+<defs>
+ <linearGradient id="metal"><stop stop-color="#434855"/><stop offset=".05" stop-color="#bbc2d2"/><stop offset=".23" stop-color="#666c79"/><stop offset=".34" stop-color="#fff"/><stop offset=".55" stop-color="#616b7d"/><stop offset=".61" stop-color="#d9eaff"/><stop offset=".65" stop-color="#364358"/><stop offset="1" stop-color="#070b13"/></linearGradient>
+ <linearGradient id="deck" x2="1" y2=".2"><stop stop-color="#fafafa"/><stop offset=".25" stop-color="#9ca0ae"/><stop offset=".5" stop-color="#424650"/><stop offset=".82" stop-color="#1561a1"/><stop offset="1" stop-color="#182934"/></linearGradient>
+ <linearGradient id="display" x2=".8" y2="1"><stop stop-color="#70717e"/><stop offset=".32" stop-color="#101620"/><stop offset=".66" stop-color="#010810"/><stop offset=".93" stop-color="#002d67"/><stop offset="1" stop-color="#010c1d"/></linearGradient>
+ <linearGradient id="blue" x2=".7" y2="1"><stop stop-color="#00ebee"/><stop offset=".52" stop-color="#00c8ff"/><stop offset="1" stop-color="#0056db"/></linearGradient>
+ <linearGradient id="wave"><stop stop-color="#0059ff" stop-opacity="0"/><stop offset=".46" stop-color="#007fff"/><stop offset=".68" stop-color="white"/><stop offset=".8" stop-color="#00cdff"/><stop offset="1" stop-color="#008aff" stop-opacity="0"/></linearGradient>
+ <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+ <clipPath id="panel"><path d="M243 112 627 59 564 367 175 350Z"/></clipPath>
+ <pattern id="keys" width="29" height="14" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="26" height="11" rx="2" fill="#070d16" stroke="#91a2b9" stroke-width=".6"/><path d="M10 5h4" stroke="#a2b5cd" stroke-width=".7"/></pattern>
+</defs>
+<ellipse cx="317" cy="426" rx="293" ry="25" fill="#000" filter="url(#blur)"/>
+<path d="M34 423 386 456 585 405 389 473Z" fill="#004894" opacity=".6" filter="url(#blur)"/>
+<path d="M157 360 225 111Q229 94 247 91L633 37Q654 34 650 54L583 374Q580 391 564 390L164 371Q154 370 157 360Z" fill="#020306" stroke="url(#metal)" stroke-width="4"/>
+<g clip-path="url(#panel)">
+<rect x="155" y="44" width="487" height="339" fill="url(#display)"/>
+<path d="M161 280 Q425 481 623 152L478 386H161Z" fill="#0068ff" opacity=".62" filter="url(#blur)"/>
+<path d="M200 296Q440 455 631 129L425 395Z" fill="url(#blue)" opacity=".45"/>
+<path d="M180 291Q438 468 633 162" stroke="#008aff" stroke-width="25" filter="url(#blur)" fill="none"/>
+<path d="M180 291Q438 468 633 162" stroke="url(#wave)" stroke-width="3" fill="none"/>
+<path d="M214 319Q439 435 630 202" stroke="url(#wave)" stroke-width="1" fill="none"/>
+<g transform="matrix(1 -.065 -.21 1 363 172)">
+<path fill="url(#blue)" d="M0 94V0H48Q66 0 65 19H17V78ZM20 30H47Q51 30 51 23H67Q68 34 60 41Q76 51 71 72Q66 95 44 96H1L19 79H43Q56 78 55 65Q55 49 42 49H20Z"/>
+<path fill="#eef3ff" d="M63 0H79Q119 0 119 46H101Q101 19 78 19H71Q71 6 63 0"/>
+<path fill="url(#blue)" d="M101 46H119Q120 96 70 96H56Q69 91 75 78Q101 76 101 46"/>
+</g></g>
+<circle cx="435" cy="75" r="2" fill="#18273c"/>
+<path d="M8 402 156 363 582 386 582 396 407 449Q395 452 375 450L16 416Q7 415 8 402Z" fill="url(#metal)"/>
+<path d="M8 402 156 363 582 386 405 438Q392 442 376 440Z" fill="url(#deck)" stroke="#adbace"/>
+<g transform="matrix(.98 .06 -1.35 .38 177 368)"><rect width="377" height="68" fill="url(#keys)"/><rect x="117" y="55" width="139" height="12" rx="4" fill="#07101b"/></g>
+<path d="M184 399 339 411 289 430 136 415Z" stroke="#d4deef" stroke-width=".7" fill="#a7b4c4" opacity=".55"/>
+<path d="M143 416 210 423Q206 430 199 429L150 424Z" fill="#4e5562"/>
+<path d="M515 409l17 -5m6 -2 8 -2m7 -2 15 -5" stroke="#01070e" stroke-width="4"/>
+</svg>
